@@ -27,13 +27,13 @@ jobs:
 
     - name: Generate keystore and build signed APK
       run: |
-        keytool -genkeypair -v -storetype PKCS12 -keystore release.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000 -storepass "123456" -keypass "123456" -dname "CN=Game, OU=Dev, O=Dev, L=City, S=State, C=US"
+        keytool -genkeypair -v -storetype PKCS12 -keystore my-upload-key.jks -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000 -storepass "123456" -keypass "123456" -dname "CN=Game, OU=Dev, O=Dev, L=City, S=State, C=US"
         
         ./gradlew assembleRelease
         
         APK_PATH=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
         
-        jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore release.keystore -storepass "123456" -keypass "123456" "$APK_PATH" my-key-alias
+        jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore my-upload-key.jks -storepass "123456" -keypass "123456" "$APK_PATH" my-key-alias
         
         mkdir -p output
         cp "$APK_PATH" output/app-release-signed.apk
