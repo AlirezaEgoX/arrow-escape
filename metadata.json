@@ -1,0 +1,6 @@
+{
+  "name": "Arrow Escape",
+  "description": "A minimalist offline directional arrow escape puzzle game with 500 solver-validated levels, daily challenges, procedural audio, and English, Persian, and Arabic support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

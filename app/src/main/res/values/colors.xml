@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="arrow_bg_navy">#FF000000</color>
+    <color name="arrow_bg_secondary">#FF121212</color>
+    <color name="arrow_cyan">#FFFFFFFF</color>
+    <color name="arrow_violet">#FFD9D9D9</color>
+    <color name="arrow_mint">#FFEBEBEB</color>
+    <color name="arrow_coral">#FFB5B5B5</color>
+    <color name="arrow_text_primary">#FFFFFFFF</color>
+    <color name="arrow_text_secondary">#FF999999</color>
+</resources>
